@@ -54,3 +54,5 @@ Contributions welcome!
 - [Poetry Camera](https://poetry.camera/) - Poetry Camera prints poems instead of pictures.
 - [Generative AI Use Cases JP](https://github.com/aws-samples/generative-ai-use-cases-jp) - This is an application implementation with a collection of business use cases for safely utilizing generative AI in business operations.
 - [AI Kanji](https://www.gatebox.ai/news/20240702-aikanji) - "AI Kanji" can recognize the remaining amount of beer and suggest the next drink to customers, enhancing the dining experience and improving service efficiency.
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - A visual education use case where models emit structured drawing instructions and a player replays them as whiteboard explanations; includes recorded lessons and maintainer-run comparisons.
