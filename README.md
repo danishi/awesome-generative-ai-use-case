@@ -54,3 +54,5 @@ Contributions welcome!
 - [Poetry Camera](https://poetry.camera/) - Poetry Camera prints poems instead of pictures.
 - [Generative AI Use Cases JP](https://github.com/aws-samples/generative-ai-use-cases-jp) - This is an application implementation with a collection of business use cases for safely utilizing generative AI in business operations.
 - [AI Kanji](https://www.gatebox.ai/news/20240702-aikanji) - "AI Kanji" can recognize the remaining amount of beer and suggest the next drink to customers, enhancing the dining experience and improving service efficiency.
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A study-agent reference that turns user materials into source-grounded study paths and quizzes, gates changes with a permission registry, and checks behavior through scripted evaluations; own-material generation needs API keys.
