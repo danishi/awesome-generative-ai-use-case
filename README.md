@@ -45,6 +45,7 @@ Contributions welcome!
 
 ## Entertainment
 - [Paidon](https://www.amazon.com/dp/4065204992) - This manga was born from a project that uses AI technology to create new manga by Osamu Tezuka.
+- [LobbyClip](https://www.lobbyclip.com/) - A consumer entertainment use case that combines two photos of friends, couples or pets into hotel-lobby duo videos; free layout previews and paid MP4 generation.
 
 ## Financial
 - [How Generative AI in Finance Addresses 10 Key Operational and Strategic Industry Challenges](https://masterofcode.com/blog/generative-ai-in-finance) - Generative AI in finance improves efficiency by automating repetitive tasks, enhances risk management, detects and prevents fraud, personalizes customer services, and optimizes investment strategies. Real-world applications include chatbots for customer interaction, fraud detection algorithms, and AI-driven investment advisory tools.
